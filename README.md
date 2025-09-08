@@ -1,5 +1,8 @@
 # eu_sou_rico1
 
+<img width="266" height="576" alt="image" src="https://github.com/user-attachments/assets/c65b3894-ab01-45a2-ba5c-89473421175d" />
+
+
 A new Flutter project.
 
 ## Getting Started
